@@ -1,0 +1,15 @@
+
+{
+  "name": "mso-ai",
+  "version": "1.0.0",
+  "description": "MSO AI Assistant",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^4.86.1",
+    "express-rate-limit": "^7.5.0"
+  }
+}
